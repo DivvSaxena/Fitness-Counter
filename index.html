@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <style>
+    .container {
+     background-image: url('https://img.freepik.com/premium-photo/black-dumbbell-against-dark-background_1192423-4254.jpg?semt=ais_hybrid&w=740&q=80');
+     height: 100vh;
+     background-size:cover;
+     max-width: 600px;
+     background-position: bottom;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     flex-direction: column;
+     margin: -10px auto;
+    }
+
+    .sub-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 200px;
+     }
+     
+     button {
+       padding: 10px;
+       border-radius: 5px;
+       border-style: none;
+     }
+    
+   #count {
+    font-size: 100px;
+    margin: 10px 0;
+    font-weight: 800;
+    color: black;
+ }
+  </style>
+
+<script type="text/javascript">
+   var num = 0;
+   
+   function increase(){
+	num += 1;
+   document.getElementById("count").innerHTML= num;
+   };
+
+  function decrease() {
+	num -=1;
+   document.getElementById("count").innerHTML= num;
+   };
+
+
+
+  </script> 
+
+
+ </head>
+ <body>
+   <div class="container">
+     <h1>
+Fitness Counter
+</h1>
+     <h2>Count your sets</h2>
+     <p id="count">
+	0
+</p>
+     <div class="sub-container">
+       <button
+	type="button" onclick="increase()"
+>Increase </button>
+       <button
+	type="button" onclick="decrease()"
+>Decrease
+ </button>
+     </div>
+   </div>
+
+
+ </body>
+</html>
